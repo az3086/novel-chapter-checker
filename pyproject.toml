@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novel-chapter-checker"
+version = "0.1.0"
+description = "Pre-publish checks for Chinese web-novel chapters: duplicate titles, missing chapters, length windows, repeated paragraphs, block lists."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "az3086" }]
+keywords = ["novel", "web-novel", "chinese", "writing", "checker"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Text Processing",
+]
+
+[project.scripts]
+novel-chapter-checker = "novel_chapter_checker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
